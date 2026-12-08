@@ -1,8 +1,8 @@
 class KeetPlayer < Formula
   desc "Low-CPU terminal audio player with visualizations, EQ and synced lyrics"
   homepage "https://github.com/amsdias/Keet"
-  url "https://github.com/amsdias/Keet/archive/refs/tags/v2.1.1.tar.gz"
-  sha256 "aaec3e3351f906313ea78c0d82d0fe4340f783881a66d462d5a7d58068f65cb8"
+  url "https://github.com/amsdias/Keet/archive/refs/tags/v2.1.2.tar.gz"
+  sha256 "28ea1347515db2a6b8598ca858bd57f959d3f725f0c45237d8b15db639bfc96c"
   license "AGPL-3.0-or-later"
 
   depends_on "rust" => :build
